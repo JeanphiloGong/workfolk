@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workfolk Replay</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">WORKFOLK / REPLAY</p>
+        <h1>Agents at work</h1>
+        <p class="lede">A read-only view of a shared world and its event history.</p>
+      </header>
+      <section class="toolbar" aria-label="Replay controls">
+        <strong data-tick>Tick 0</strong>
+        <button data-play type="button">Play</button>
+        <button data-step type="button">Step</button>
+        <button data-reset type="button">Reset</button>
+      </section>
+      <section class="board">
+        <article>
+          <h2>Agents</h2>
+          <ul data-agents></ul>
+        </article>
+        <article>
+          <h2>Events</h2>
+          <ul data-events></ul>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

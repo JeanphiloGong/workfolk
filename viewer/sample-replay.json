@@ -1,0 +1,28 @@
+{
+  "frames": [
+    {
+      "tick": 0,
+      "agents": [
+        {"name": "Researcher", "activity": "Choosing an activity", "status": "deciding"},
+        {"name": "Writer", "activity": "Waiting for a briefing", "status": "waiting"}
+      ],
+      "events": ["goal_opened"]
+    },
+    {
+      "tick": 1,
+      "agents": [
+        {"name": "Researcher", "activity": "Reading supplied source", "status": "working"},
+        {"name": "Writer", "activity": "Waiting for a briefing", "status": "waiting"}
+      ],
+      "events": ["activity_proposed", "execution_started"]
+    },
+    {
+      "tick": 2,
+      "agents": [
+        {"name": "Researcher", "activity": "Finished briefing", "status": "idle"},
+        {"name": "Writer", "activity": "Drafting from briefing", "status": "working"}
+      ],
+      "events": ["artifact_published", "activity_completed", "activity_ready", "execution_started"]
+    }
+  ]
+}

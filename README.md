@@ -32,5 +32,7 @@ while the shared-world rules remain independent of model calls.
 - The existing `social-media` repository remains the real social-content
   application and is not a dependency of this project.
 
-The package is currently a V0 TypeScript implementation scaffold. Runtime
-behavior starts in the handbook's V1, and Pi-backed execution starts in V5.
+The runtime currently contains the V1 through V5 world, coordination, replay,
+and Pi controller checkpoints, the V6 read-only viewer, and the V7 social-media
+mapping adapter. Run `npm test` for the deterministic checks. The adapter does
+not perform real platform operations.
