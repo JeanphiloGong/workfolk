@@ -1,5 +1,7 @@
 # Workfolk
 
+Implementation roadmap: [PLAN.md](PLAN.md).
+
 Workfolk is a small playable world for autonomous agents that share goals,
 resources, tools, and work products.
 
